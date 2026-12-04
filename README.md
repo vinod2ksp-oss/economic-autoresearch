@@ -98,3 +98,7 @@ $econ-auto-research
 采用 Agent Skills 的 Markdown 指令与参考资源结构；研究所需计算工具与数据依具体项目配置。
 
 **Research value → Economic mechanism → Credible evidence → Clear argument.**
+
+## License
+
+本项目采用 [MIT License](LICENSE) 开源许可证。
